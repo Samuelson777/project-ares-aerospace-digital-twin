@@ -6,13 +6,13 @@ By- SAMUELSON G
 
 ---
 
-## ## Overview
+## Overview
 
 **Project Ares** bridges the gap between abstract physics equations and intuitive user comprehension. It places the user in the role of a Lead Aerospace Engineer testing the experimental Ares-1 airframe. The mission is to push the vehicle through violent atmospheric friction, survive peak aerodynamic stress (Max-Q), and conquer the ultimate milestone: reaching an altitude of **10,000 meters** while maintaining a safe structural Factor of Safety (**FOS > 1.5**).
 
 ---
 
-## ## Key Features
+## Key Features
 
 * **3D Interactive Launchpad:** Built using Three.js with OrbitControls, allowing users to rotate, zoom, and inspect the vehicle from isometric or launchpad views, complete with an internal X-ray wireframe toggle.
 * **Real-Time Flight Physics:** Simulates real-time atmospheric density decay, aerodynamic drag ($C_d$), thrust curves, mass depletion, and gravity.
@@ -22,7 +22,7 @@ By- SAMUELSON G
 
 ---
 
-## ## Tech Stack
+## Tech Stack
 
 * **HTML5 / ES6+ JavaScript:** Core simulation engine and UI logic.
 * **Tailwind CSS:** Modern, responsive, dark-themed glassmorphism interface styling.
@@ -31,7 +31,7 @@ By- SAMUELSON G
 
 ---
 
-## ## Quick Start / Installation
+## Quick Start / Installation
 
 Project Ares is fully self-contained in a single file for zero-configuration deployment.
 
@@ -41,7 +41,7 @@ Project Ares is fully self-contained in a single file for zero-configuration dep
 
 ---
 
-## ## Project Conclusion
+## Project Conclusion
 
 **Project Ares // Narrative Digital Twin & FSI Suite** successfully demonstrates the integration of real-time web technologies, aerodynamic physics, and interactive data visualization into a unified engineering platform. By combining a 3D Three.js launchpad environment, dynamic Chart.js telemetry tracking, and material yield safety assessments, the application bridges the gap between abstract physics equations and intuitive user comprehension.
 
@@ -49,7 +49,7 @@ Engineers and students can instantly visualize complex aerospace phenomena—suc
 
 ---
 
-## ## Future Enhancements
+## Future Enhancements
 
 To expand the capabilities and fidelity of Project Ares in future iterations, several advanced features can be integrated:
 
